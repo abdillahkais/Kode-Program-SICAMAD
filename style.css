@@ -1,0 +1,220 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-image: url("https://www.bates.edu/wordpress/files/2016/07/pattern1.jpg"); 
+    background-repeat: no-repeat; 
+    background-position: center center; 
+    background-size: cover;
+    /*background-color: #0f2763; /* Warna hijau untuk header */
+    color: white;
+    padding: 1em 0;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin: 0;
+    padding-bottom: 5px;
+}
+
+nav {
+    background-color: #333;
+    color: white;
+    padding: 0.8em 0;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex; /* Untuk menata item menu secara horizontal */
+    justify-content: center; /* Memusatkan item menu */
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav a {
+    color: white;
+    padding: 0.5em 1em;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    border-radius: 4px;
+}
+
+nav a:hover, nav a.active {
+    background-color: #575757;
+}
+
+/* Styling untuk tombol Login yang terpisah */
+.nav-login-button {
+    background-color: #2196F3; /* Biru terang */
+    padding: 8px 15px;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+    margin-left: auto; /* Mendorong tombol ke kanan jika menggunakan flexbox */
+}
+
+.nav-login-button:hover {
+    background-color: #1976D2; /* Biru lebih gelap saat hover */
+}
+
+
+.container {
+    width: 80%;
+    max-width: 1100px; /* Batas lebar maksimal */
+    margin: 20px auto;
+    overflow: hidden;
+    padding: 0 20px; /* Padding samping */
+}
+
+.hero {
+    background-color: #e0f2f7; /* Warna biru muda */
+    padding: 50px 20px;
+    text-align: center;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.hero h2 {
+    color: #2196F3; /* Warna biru */
+    margin-bottom: 15px;
+    font-size: 2.5em;
+}
+
+.section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.section h3 {
+    color: #4CAF50;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+/* Styling untuk daftar alur */
+.section ol {
+    list-style-type: decimal;
+    padding-left: 25px;
+}
+.section ol li {
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1.5em 0;
+    margin-top: 30px;
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+}
+
+/* Responsif dasar */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    nav ul li {
+        margin: 10px 0;
+    }
+    .container {
+        width: 95%;
+        padding: 0 10px;
+    }
+}
+
+.login-container {
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    max-width: 400px; /* Lebar maksimum formulir login */
+    margin: 50px auto; /* Memusatkan kontainer */
+    text-align: center;
+}
+
+.login-container h2 {
+    color: #4CAF50; /* Warna hijau */
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block; /* Membuat label berada di baris sendiri */
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input[type="text"],
+.form-group input[type="password"] {
+    width: calc(100% - 20px); /* Kurangi padding dari total lebar */
+    padding: 12px 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="password"]:focus {
+    border-color: #2196F3; /* Warna biru saat fokus */
+    outline: none;
+    box-shadow: 0 0 5px rgba(33, 150, 243, 0.5);
+}
+
+.login-button {
+    background-color: #4CAF50; /* Hijau */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%; /* Tombol memenuhi lebar kontainer */
+    margin-top: 15px;
+}
+
+.login-button:hover {
+    background-color: #45a049; /* Hijau lebih gelap saat hover */
+}
+
+.form-links {
+    margin-top: 20px;
+    font-size: 0.9em;
+}
+
+.form-links a {
+    color: #2196F3;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.form-links a:hover {
+    text-decoration: underline;
+}
